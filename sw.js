@@ -1,4 +1,4 @@
-const C='labirin-anna-v2';
+const C='labirin-anna-v3';
 const FILES=["./", "index.html", "manifest.webmanifest", "icon-192.png", "icon-512.png", "ambil_boneka.mp3", "anna_senang.mp3", "bintang.mp3", "elsa_senang.mp3", "menang_level.mp3", "mulai_level.mp3", "musik_labirin.mp3", "sampai_gerbang.mp3"];
 const CDN='https://cdnjs.cloudflare.com/ajax/libs/three.js/r128/three.min.js';
 self.addEventListener('install',e=>{e.waitUntil(caches.open(C).then(c=>c.addAll(FILES.map(f=>new Request(f,{cache:'reload'}))).then(()=>c.add(new Request(CDN,{mode:'no-cors'})).catch(()=>{}))));self.skipWaiting()});
